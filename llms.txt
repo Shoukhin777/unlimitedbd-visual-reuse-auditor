@@ -1,0 +1,9 @@
+# UnlimitedBD Visual Reuse Auditor
+
+> Measure exact and near-duplicate visual fingerprints across a new video timeline and a supplied archive, with duration-weighted review flags.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Consumes externally computed 64-bit perceptual hashes; does not extract frames or establish copyright, semantic originality or artistic quality. Similarity is a review signal.

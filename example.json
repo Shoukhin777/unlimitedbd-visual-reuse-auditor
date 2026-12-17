@@ -1,0 +1,17 @@
+{
+  "distance": 2,
+  "max_reuse_fraction": 0.25,
+  "archive": [
+    "0000000000000000"
+  ],
+  "shots": [
+    {
+      "hash": "0000000000000001",
+      "duration_ms": 1000
+    },
+    {
+      "hash": "ffffffffffffffff",
+      "duration_ms": 4000
+    }
+  ]
+}
